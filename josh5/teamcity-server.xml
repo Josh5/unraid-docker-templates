@@ -15,7 +15,7 @@ This is an official JetBrains TeamCity server image. The image is suitable for p
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8111]/</WebUI>
   <TemplateURL/>
-  <Icon>https://seeklogo.com/images/T/team-city-logo-8FEEB62EC1-seeklogo.com.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Josh5/unraid-docker-templates/master/images/shared-team-city-logo-8feeb62ec1-seeklogo.com-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
