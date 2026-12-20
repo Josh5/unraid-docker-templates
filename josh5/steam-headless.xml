@@ -27,7 +27,7 @@
     <Category>GameServers:</Category>
     <WebUI>https://[IP]:8483/</WebUI>
     <TemplateURL>https://steamheadless.com/docs/installation/deployment/unraid-template/</TemplateURL>
-    <Icon>https://steamheadless.com/img/steam-headless-unraid-template-icon.png</Icon>
+    <Icon>https://raw.githubusercontent.com/Josh5/unraid-docker-templates/master/images/steam-headless-icon.png</Icon>
     <ExtraParams>--hostname=steam-headless --security-opt writable-cgroups=true
         --security-opt seccomp=unconfined --security-opt systempaths=unconfined --cgroupns private
         --cap-add SYS_ADMIN --cap-add SYS_PTRACE --cap-add NET_ADMIN --cap-add DAC_READ_SEARCH
